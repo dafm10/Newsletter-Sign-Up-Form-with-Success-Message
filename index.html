@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./assets/css/main.css" />
+    <script defer src="./index.js"></script>
+    <title>Newsletter Sign-Up form With Sucess Message</title>
+  </head>
+  <body>
+    <main id="mainView" class="main-container">
+      <section class="section-container">
+        <div class="hero-image">
+          <picture class="picture-image">
+            <source
+              media="(min-width: 90rem)"
+              srcset="./assets/images/illustration-sign-up-desktop.svg"
+            />
+            <source
+              media="(min-width: 48rem)"
+              srcset="./assets/images/illustration-sign-up-tablet.svg"
+            />
+            <img
+              src="./assets/images/illustration-sign-up-mobile.svg"
+              alt="hero principal"
+            />
+          </picture>
+        </div>
+        <div class="content">
+          <div class="content-text">
+            <h1 class="content-text-title textPreset-1">Stay updated!</h1>
+            <p class="content-text-description textPreset-2-regular">
+              Join 60,000+ product managers receiving monthly updates on:
+            </p>
+            <div class="content-text-list">
+              <ul class="ul-list textPreset-2-regular">
+                <li>Product discovery and building what matters</li>
+                <li>Measuring to ensure updates are a success</li>
+                <li>And much more!</li>
+              </ul>
+            </div>
+          </div>
+          <div class="content-form">
+            <form action="" id="form" class="form-line">
+              <div class="email-content">
+                <div class="labels">
+                  <label for="email" class="textPreset-3">Email address</label>
+                  <span
+                    for="email"
+                    class="textPreset-3"
+                    id="error-message"
+                  ></span>
+                </div>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="email@company.com"
+                />
+              </div>
+              <button
+                id="subscribeBtn"
+                class="btn-primary textPreset-2-bold"
+                type="submit"
+              >
+                Suscribe to monthly newsletter
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <main id="successView" class="main-container-success">
+      <section class="content">
+        <section class="message">
+          <img
+            class="icon-success"
+            src="../assets/images/icon-success.svg"
+            alt="icono de check"
+          />
+          <h2 class="message-title textPreset-1">Thanks for subscribing!</h2>
+          <p class="message-text textPreset-2-regular">
+            A confirmation email has been sent to
+            <span id="emailDisplay"></span>. Please open it and click the button
+            inside to confirm your subscription
+          </p>
+        </section>
+        <button
+          id="dismissBtn"
+          class="btn-primary textPreset-2-bold"
+          type="submit"
+        >
+          Dismiss message
+        </button>
+      </section>
+    </main>
+  </body>
+</html>

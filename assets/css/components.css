@@ -1,0 +1,30 @@
+.btn-primary {
+  padding: var(--spacing--200) var(--spacing--600);
+  background-color: var(--blue-800);
+  color: var(--white);
+  border-radius: var(--spacing--100);
+  width: 100%;
+}
+
+.btn-primary:active {
+  background: var(--gradient);
+  border: 0px solid var(--white);
+  box-shadow: 0 1rem 2rem 0 rgba(255, 97, 85, 0.5);
+}
+
+input {
+  padding: var(--spacing--200) var(--spacing--300);
+  border: 1px solid var(--grey);
+  border-radius: var(--spacing--100);
+}
+
+input:focus {
+  border: 1px solid var(--blue-800);
+  outline: none;
+}
+
+.input-error {
+  background-color: var(--red--100);
+  border: 1px solid var(--red);
+  color: var(--red);
+}

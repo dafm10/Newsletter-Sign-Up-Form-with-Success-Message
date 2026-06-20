@@ -1,0 +1,21 @@
+:root {
+  /* COLORS */
+  --white: #ffffff;
+  --grey: #949494;
+  --red: #ff6155;
+  --red--100: #ffe7e6;
+  --blue-700: #36384d;
+  --blue-800: #242742;
+  --gradient: linear-gradient(to right, #ff6a3a 0%, #ff527b 100%);
+
+  /* SPACING */
+  --spacing--100: 0.5rem; /* 8px */
+  --spacing--200: 1rem; /* 16px */
+  --spacing--300: 1.5rem; /* 24px */
+  --spacing--400: 2rem; /* 32px */
+  --spacing--500: 2.5rem; /* 40px */
+  --spacing--600: 3rem; /* 48px */
+  --spacing--800: 4rem; /* 64px */
+  --spacing--900: 4.5rem; /* 72px */
+  --spacing--1300: 6.5rem; /* 104px */
+}
